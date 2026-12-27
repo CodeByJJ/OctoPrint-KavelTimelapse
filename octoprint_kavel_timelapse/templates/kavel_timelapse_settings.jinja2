@@ -1,0 +1,34 @@
+<form class="form-horizontal">
+  <h3>Kavel Timelapse Manifest</h3>
+  <p>Automatically writes a local <code>.kavel-shot.json</code> sidecar manifest next to each completed timelapse with zero external network calls.</p>
+  <div class="control-group">
+    <div class="controls">
+      <label class="checkbox">
+        <input type="checkbox" data-bind="checked: settings.plugins.kavel_timelapse.enabled">
+        Export sidecar JSON manifest on MovieDone
+      </label>
+    </div>
+  </div>
+  <div class="control-group">
+    <label class="control-label">Aspect Ratio</label>
+    <div class="controls">
+      <select data-bind="value: settings.plugins.kavel_timelapse.aspect_ratio">
+        <option value="16:9">16:9 Widescreen</option>
+        <option value="9:16">9:16 Vertical Shorts</option>
+        <option value="1:1">1:1 Square</option>
+      </select>
+    </div>
+  </div>
+  <div class="control-group">
+    <label class="control-label">Camera Motion Style</label>
+    <div class="controls">
+      <input type="text" class="input-block-level" data-bind="value: settings.plugins.kavel_timelapse.camera_style">
+    </div>
+  </div>
+  <div class="control-group">
+    <label class="control-label">Soundtrack Mood</label>
+    <div class="controls">
+      <input type="text" class="input-block-level" data-bind="value: settings.plugins.kavel_timelapse.soundtrack_mood">
+    </div>
+  </div>
+</form>
